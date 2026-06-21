@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:Routing.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:Graph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:Routing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:Graph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:UI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\HYPER-LOCAL DISASTER RELIEF MAPPER.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{532F7402-0722-4CF3-8AB5-503487C8BFC0}|HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj|solutionrelative:HYPER-LOCAL DISASTER RELIEF MAPPER.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Routing.cpp",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.cpp",
+              "RelativeDocumentMoniker": "Routing.cpp",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.cpp*",
+              "RelativeToolTip": "Routing.cpp*",
+              "ViewState": "AgIAANEAAAAAAAAAAAAAwNsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T18:18:38.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Graph.cpp",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.cpp",
+              "RelativeDocumentMoniker": "Graph.cpp",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.cpp*",
+              "RelativeToolTip": "Graph.cpp*",
+              "ViewState": "AgIAADwBAAAAAAAAAAAAwF0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T18:18:09.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UI.cpp",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.cpp",
+              "RelativeDocumentMoniker": "UI.cpp",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.cpp*",
+              "RelativeToolTip": "UI.cpp*",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T18:17:26.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Routing.h",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.h",
+              "RelativeDocumentMoniker": "Routing.h",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Routing.h*",
+              "RelativeToolTip": "Routing.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T18:16:39.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Graph.h",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.h",
+              "RelativeDocumentMoniker": "Graph.h",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Graph.h*",
+              "RelativeToolTip": "Graph.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T18:16:06.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UI.h",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.h",
+              "RelativeDocumentMoniker": "UI.h",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\UI.h*",
+              "RelativeToolTip": "UI.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T18:15:36.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Global.h",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Global.h",
+              "RelativeDocumentMoniker": "Global.h",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\Global.h*",
+              "RelativeToolTip": "Global.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T18:13:58.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HYPER-LOCAL DISASTER RELIEF MAPPER.cpp",
+              "DocumentMoniker": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\HYPER-LOCAL DISASTER RELIEF MAPPER.cpp",
+              "RelativeDocumentMoniker": "HYPER-LOCAL DISASTER RELIEF MAPPER.cpp",
+              "ToolTip": "D:\\Third Semester\\DSA PROJECT\\HYPER-LOCAL DISASTER RELIEF MAPPER\\HYPER-LOCAL DISASTER RELIEF MAPPER.cpp*",
+              "RelativeToolTip": "HYPER-LOCAL DISASTER RELIEF MAPPER.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T18:11:37.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

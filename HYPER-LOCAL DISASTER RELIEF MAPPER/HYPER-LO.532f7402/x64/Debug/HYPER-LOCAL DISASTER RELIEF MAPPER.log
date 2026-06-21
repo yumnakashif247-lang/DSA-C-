@@ -1,0 +1,7 @@
+﻿  Graph.cpp
+  HYPER-LOCAL DISASTER RELIEF MAPPER.cpp
+  Routing.cpp
+D:\Third Semester\DSA PROJECT\HYPER-LOCAL DISASTER RELIEF MAPPER\Routing.cpp(6,15): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  UI.cpp
+  Generating Code...
+  HYPER-LOCAL DISASTER RELIEF MAPPER.vcxproj -> D:\Third Semester\DSA PROJECT\HYPER-LOCAL DISASTER RELIEF MAPPER\x64\Debug\HYPER-LOCAL DISASTER RELIEF MAPPER.exe
